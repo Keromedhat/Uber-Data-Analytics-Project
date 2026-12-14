@@ -1,7 +1,7 @@
 # 🚖 Uber Data Analytics Project  
 
 A data analytics project exploring **Uber ride patterns** through Python data cleaning and interactive **Power BI dashboards**.  
-This project provides key insights into customer behavior, driver performance, and trip trends across Cairo.  
+This project provides key insights into customer behavior, driver performance, and trip trends in the NCR region of India. The dataset is the NCR ride bookings export (India), which is why the payment mix is dominated by UPI and the vehicle types are Auto, Go Mini, Go Sedan, Bike, eBike and Premier Sedan.  
 
 ---
 
